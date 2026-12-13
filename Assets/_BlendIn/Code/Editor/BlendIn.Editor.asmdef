@@ -1,0 +1,32 @@
+{
+    "name": "BlendIn.Editor",
+    "rootNamespace": "BlendIn.Editor",
+    "references": [
+        "BlendIn.Core",
+        "BlendIn.Bootstrap",
+        "BlendIn.Utilities",
+        "BlendIn.Data",
+        "BlendIn.Gameplay",
+        "BlendIn.AI",
+        "BlendIn.Missions",
+        "BlendIn.Events",
+        "BlendIn.Abilities",
+        "BlendIn.Progression",
+        "BlendIn.Economy",
+        "BlendIn.Networking",
+        "BlendIn.UI",
+        "BlendIn.Input",
+        "BlendIn.Localization"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,17 @@
+{
+    "name": "BlendIn.Economy",
+    "rootNamespace": "BlendIn.Economy",
+    "references": [
+        "BlendIn.Core",
+        "BlendIn.Data"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

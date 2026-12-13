@@ -1,0 +1,18 @@
+{
+    "name": "BlendIn.Missions",
+    "rootNamespace": "BlendIn.Missions",
+    "references": [
+        "BlendIn.Core",
+        "BlendIn.Utilities",
+        "BlendIn.Data"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

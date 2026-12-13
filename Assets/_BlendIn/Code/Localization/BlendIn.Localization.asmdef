@@ -1,0 +1,17 @@
+{
+    "name": "BlendIn.Localization",
+    "rootNamespace": "BlendIn.Localization",
+    "references": [
+        "BlendIn.Core",
+        "BlendIn.Utilities"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

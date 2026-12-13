@@ -1,0 +1,16 @@
+{
+    "name": "BlendIn.Data",
+    "rootNamespace": "BlendIn.Data",
+    "references": [
+        "BlendIn.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

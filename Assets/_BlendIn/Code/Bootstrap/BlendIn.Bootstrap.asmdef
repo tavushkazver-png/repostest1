@@ -1,0 +1,22 @@
+{
+    "name": "BlendIn.Bootstrap",
+    "rootNamespace": "BlendIn.Bootstrap",
+    "references": [
+        "BlendIn.Core",
+        "BlendIn.Utilities",
+        "BlendIn.Data",
+        "BlendIn.Gameplay",
+        "BlendIn.Missions",
+        "BlendIn.Abilities",
+        "BlendIn.Economy"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

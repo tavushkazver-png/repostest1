@@ -1,0 +1,17 @@
+{
+    "name": "BlendIn.Input",
+    "rootNamespace": "BlendIn.Input",
+    "references": [
+        "BlendIn.Core",
+        "BlendIn.Utilities"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

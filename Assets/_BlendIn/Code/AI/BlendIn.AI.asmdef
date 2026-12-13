@@ -1,0 +1,19 @@
+{
+    "name": "BlendIn.AI",
+    "rootNamespace": "BlendIn.AI",
+    "references": [
+        "BlendIn.Core",
+        "BlendIn.Utilities",
+        "BlendIn.Data",
+        "BlendIn.Gameplay"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
